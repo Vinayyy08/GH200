@@ -1,0 +1,14 @@
+name: Debug-Demo
+
+on: push
+
+jobs:
+  debug-job:
+    runs-on: ubuntu@latest
+
+    steps:
+      - name: Print Hello
+        run: echo "Hello World"
+
+      - name: Print Date
+        run: date
